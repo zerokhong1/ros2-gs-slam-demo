@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gs_slam_bringup</name>
+  <version>1.0.0</version>
+  <description>Launch files and configs for 3DGS-SLAM perception demo</description>
+  <maintainer email="congthai@example.com">Cong Thai</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>gs_slam_data</exec_depend>
+  <exec_depend>gs_slam_tracker</exec_depend>
+  <exec_depend>gs_slam_render</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

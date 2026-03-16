@@ -1,0 +1,37 @@
+# ORB-SLAM3 Settings for Replica dataset (RGB-D mode, headless)
+# Replica uses perfect pinhole camera, no distortion
+
+%YAML:1.0
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters
+#--------------------------------------------------------------------------------------------
+Camera.type: "PinHole"
+Camera1.fx: 600.0
+Camera1.fy: 600.0
+Camera1.cx: 340.0
+Camera1.cy: 340.0
+
+Camera1.k1: 0.0
+Camera1.k2: 0.0
+Camera1.p1: 0.0
+Camera1.p2: 0.0
+Camera1.k3: 0.0
+
+Camera.width: 680
+Camera.height: 680
+Camera.fps: 30
+
+Camera.RGB: 1
+RGBD.DepthMapFactor: 6553.5   # Replica: depth stored as uint16, scale varies
+
+Viewer.ThDepth: 40.0
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+ORBextractor.nFeatures: 1000
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
